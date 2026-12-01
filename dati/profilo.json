@@ -1,0 +1,271 @@
+{
+ "abbreviazione_santo": {
+  "non_santo": [
+   "congregazione",
+   "consulta",
+   "rota",
+   "inquisizione",
+   "penitenzieria",
+   "camera",
+   "santità",
+   "maestà",
+   "altezza",
+   "eccellenza",
+   "eminenza",
+   "signoria",
+   "beatitudine",
+   "reverenza",
+   "serenità",
+   "illustrissima",
+   "illustrissimo",
+   "pontefice"
+  ],
+  "sant_apostrofo": [
+   "uffizio",
+   "officio",
+   "ufficio"
+  ],
+  "santa": [
+   "sede"
+  ],
+  "santo": [
+   "padre"
+  ],
+  "s_t_prima_di": [
+   "Officio",
+   "Officij",
+   "Offizio",
+   "Ufficio",
+   "Ufficij",
+   "Uffizio"
+  ]
+ },
+ "produttore": {
+  "ente": "Inquisizione",
+  "preposizione": "di",
+  "preposizione_elisa": "d'",
+  "prefisso_lungo": "Tribunale dell'",
+  "sinonimi": [
+   "Sant'Uffizio",
+   "Santo Uffizio",
+   "Sant'Ufficio",
+   "Santo Ufficio"
+  ],
+  "eccezioni": {
+   "Roma": "Sant'Uffizio"
+  }
+ },
+ "anni_ammessi": [
+  1200,
+  1899
+ ],
+ "vocabolari": {
+  "reato": [
+   "Eresia",
+   "Magia",
+   "Bestemmia e miscredenza",
+   "Sacramenti",
+   "Giurisdizione",
+   "Ebraismo",
+   "Censura",
+   "Crimini sessuali",
+   "Santità",
+   "Clero",
+   "Islam",
+   "Istruzioni della Congregazione",
+   "Cristiani e riti orientali",
+   "Protestanti",
+   "Dispute dottrinali",
+   "Liturgia",
+   "Miracoli",
+   "Scienze",
+   "Inosservanza religiosa"
+  ],
+  "supporto": [
+   "cartaceo",
+   "papiraceo",
+   "pergamenaceo",
+   "membranaceo"
+  ],
+  "tipologia_documentaria": [
+   "Atti",
+   "Processi",
+   "Atti per diversi",
+   "Informazioni",
+   "Denunce",
+   "Atti difensivi"
+  ],
+  "soggetto": [
+   "Inquisizione di Modena",
+   "Inquisizione di Reggio Emilia",
+   "Inquisizione di Bologna",
+   "Inquisizione di Napoli"
+  ],
+  "lingua": [
+   "Italiano",
+   "Latino",
+   "Francese",
+   "Slavo"
+  ],
+  "definizione": [
+   "fascicolo"
+  ]
+ },
+ "equivalenze": {
+  "reato": {
+   "Bigamia": "Crimini sessuali",
+   "Apostasia": "Eresia",
+   "Ebrei": "Ebraismo"
+  }
+ },
+ "normalizzazioni": {
+  "Eresia*": "Eresia"
+ },
+ "termini_reato": [
+  {
+   "termine": "Apostasia",
+   "classe": "Eresia",
+   "varianti": []
+  },
+  {
+   "termine": "Astrologia",
+   "classe": "Magia",
+   "varianti": []
+  },
+  {
+   "termine": "Bestemmie ereticali",
+   "classe": "Bestemmia e miscredenza",
+   "varianti": []
+  },
+  {
+   "termine": "Bigamia",
+   "classe": "Crimini sessuali",
+   "varianti": []
+  },
+  {
+   "termine": "Sollecitazione in confessione",
+   "classe": "Sacramenti",
+   "varianti": [
+    "Violazione del segreto confessionale"
+   ]
+  },
+  {
+   "termine": "Comportamento gravemente irreligioso",
+   "classe": "Bestemmia e miscredenza",
+   "varianti": []
+  },
+  {
+   "termine": "Illeciti collegati allo stato ecclesiastico",
+   "classe": "Sacramenti",
+   "varianti": []
+  },
+  {
+   "termine": "Eresia manifesta, convinta e pertinace",
+   "classe": "Eresia",
+   "varianti": [
+    "Eresia manifesta convinta e pertinace"
+   ]
+  },
+  {
+   "termine": "Offese e intralci al Sant'Uffizio",
+   "classe": "Giurisdizione",
+   "varianti": []
+  },
+  {
+   "termine": "Reati relativi agli Ebrei",
+   "classe": "Ebraismo",
+   "varianti": []
+  },
+  {
+   "termine": "Inosservanza dei precetti della Chiesa",
+   "classe": "Bestemmia e miscredenza",
+   "varianti": []
+  },
+  {
+   "termine": "Lettura e possesso di libri proibiti",
+   "classe": "Censura",
+   "varianti": []
+  },
+  {
+   "termine": "Magia, stregoneria e superstizione in genere",
+   "classe": "Magia",
+   "varianti": []
+  },
+  {
+   "termine": "Superstizione qualificata per ricerca tesori",
+   "classe": "Magia",
+   "varianti": []
+  },
+  {
+   "termine": "Ossessione diabolica",
+   "classe": "Bestemmia e miscredenza",
+   "varianti": []
+  },
+  {
+   "termine": "Proposizioni ereticali",
+   "classe": "Eresia",
+   "varianti": []
+  },
+  {
+   "termine": "Questua illecita",
+   "classe": "Giurisdizione",
+   "varianti": [
+    "Questua non autorizzata"
+   ]
+  },
+  {
+   "termine": "Atti sacrileghi o gravemente irriverenti",
+   "classe": "Bestemmia e miscredenza",
+   "varianti": []
+  },
+  {
+   "termine": "Santità millantata",
+   "classe": "Santità",
+   "varianti": []
+  },
+  {
+   "termine": "Abiura formalizzata",
+   "classe": "Eresia",
+   "varianti": []
+  },
+  {
+   "termine": "Amministrazione",
+   "classe": "Giurisdizione",
+   "varianti": []
+  },
+  {
+   "termine": "Tribunali locali",
+   "classe": "Giurisdizione",
+   "varianti": []
+  }
+ ],
+ "titolo": {
+  "tipi_titolo": {
+   "Atti": "circa",
+   "Processo": "contro",
+   "Copia del processo": "contro",
+   "Informazioni": "circa",
+   "Atti difensivi": "circa",
+   "Denuncia": "contro",
+   "Atti del processo": "contro"
+  },
+  "connettore_fisso": {
+   "Atti": "circa",
+   "Denuncia": "contro",
+   "Denunce": "contro"
+  },
+  "plurale_tipo": {
+   "Denuncia": "Denunce"
+  },
+  "parola_tipologia": {
+   "Atti": "Atti",
+   "Informazioni": "Informazioni",
+   "Denunce": "Denuncia",
+   "Processi": "Processo",
+   "Processo": "Processo",
+   "Atti difensivi": "Atti difensivi"
+  },
+  "tipologia_per_diversi": "Atti per diversi",
+  "soglia_diversi": 3
+ }
+}

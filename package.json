@@ -1,0 +1,36 @@
+{
+  "name": "trama-nucleo",
+  "version": "0.1.0",
+  "description": "Regole di normalizzazione, lettura dei fogli e archivio SQLite di Trama.",
+  "type": "module",
+  "exports": {
+    "./*.js": {
+      "types": "./dist/*.d.ts",
+      "default": "./dist/*.js"
+    }
+  },
+  "files": [
+    "dist",
+    "dati"
+  ],
+  "scripts": {
+    "compila": "tsc -p tsconfig.json && node -e \"require('fs').copyFileSync('src/archivio/schema.sql','dist/archivio/schema.sql')\"",
+    "prova": "vitest run",
+    "prepare": "npm run compila",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "exceljs": "^4.4.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zvg9c6jbpt-tech/trama-nucleo.git"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.7",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.1"
+  }
+}
